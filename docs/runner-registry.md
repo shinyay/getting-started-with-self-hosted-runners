@@ -16,23 +16,25 @@ This document tracks which ACI containers are running self-hosted runners and wh
 
 | Container | Repository | Labels (custom) | CPU | Memory | Status |
 |-----------|-----------|-----------------|:---:|:------:|:------:|
-| `ghrunner-aci-01` | [awesome-shinyay-knowledge-base-tech-articles](https://github.com/shinyay/awesome-shinyay-knowledge-base-tech-articles) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
+| `ghrunner-aci-01` | [awesome-shinyay-knowledge-base-tech-articles](https://github.com/shinyay/awesome-shinyay-knowledge-base-tech-articles) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.6) |
 | `ghrunner-aci-02` | [awesome-shinyay-knowledge-base](https://github.com/shinyay/awesome-shinyay-knowledge-base) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
 | `ghrunner-aci-03` | [gh-changelog](https://github.com/shinyay/gh-changelog) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
-| `ghrunner-aci-04` | [gh-changelog-zenn](https://github.com/shinyay/gh-changelog-zenn) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
+| `ghrunner-aci-04` | [gh-changelog-zenn](https://github.com/shinyay/gh-changelog-zenn) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.6) |
 | `ghrunner-aci-05` | [continuous-cloud-agent](https://github.com/shinyay/continuous-cloud-agent) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
 | `ghrunner-aci-06` | [dexter-for-japan](https://github.com/shinyay/dexter-for-japan) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.6) |
-| `ghrunner-aci-07` | [ghcp-6-layer-agentic-platform](https://github.com/shinyay/ghcp-6-layer-agentic-platform) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
-| `ghrunner-aci-08` | [getting-started-with-token-optimization](https://github.com/shinyay/getting-started-with-token-optimization) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (GH_PAT, restart=Always, v0.6.5) |
+| `ghrunner-aci-07` | [ghcp-6-layer-agentic-platform](https://github.com/shinyay/ghcp-6-layer-agentic-platform) | `azure,linux,x64,aci` | 2 | 4 GB | ⏸ Stopped (GitHub deregistered; ephemeral, GH_PAT, restart=Always, v0.6.5) |
+| `ghrunner-aci-08` | [getting-started-with-token-optimization](https://github.com/shinyay/getting-started-with-token-optimization) | `azure,linux,x64,aci` | 2 | 4 GB | ⏸ Stopped (GitHub deregistered; GH_PAT, restart=Always, v0.6.5) |
 | `ghrunner-aci-09` | [gh-internal-notes](https://github.com/shinyay/gh-internal-notes) (private) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (GH_PAT, v0.6.5) |
-| `ghrunner-aci-10` | [polyclaw-jp](https://github.com/shinyay/polyclaw-jp) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
-| `ghrunner-aci-11` | [tokopt](https://github.com/shinyay/tokopt) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (GH_PAT, v0.6.5) |
+| `ghrunner-aci-10` | [polyclaw-jp](https://github.com/shinyay/polyclaw-jp) | `azure,linux,x64,aci` | 2 | 4 GB | ⏸ Stopped (GitHub deregistered; ephemeral, GH_PAT, restart=Always, v0.6.5) |
+| `ghrunner-aci-11` | [tokopt](https://github.com/shinyay/tokopt) | `azure,linux,x64,aci` | 2 | 4 GB | ⏸ Stopped (GitHub deregistered; GH_PAT, v0.6.5) |
 | `ghrunner-aci-12` | [knowlege-base-template](https://github.com/shinyay/knowlege-base-template) (private) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
-| `ghrunner-aci-13` | [knowlege-base-spring-boot](https://github.com/shinyay/knowlege-base-spring-boot) (private) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
+| `ghrunner-aci-13` | [knowlege-base-spring-boot](https://github.com/shinyay/knowlege-base-spring-boot) (private) | `azure,linux,x64,aci` | 2 | 4 GB | ⏸ Stopped (GitHub deregistered; ephemeral, GH_PAT, restart=Always, v0.6.5) |
 | `ghrunner-aci-14` | [getting-started-with-copilot-app](https://github.com/shinyay/getting-started-with-copilot-app) | `azure,linux,x64,aci` | 2 | 4 GB | ✅ Online (RUNNER_TOKEN, restart=Never, v0.6.5) |
 | `ghrunner-aci-15` | [aks-latest-features-lab](https://github.com/shinyay/aks-latest-features-lab) (private) | `azure,linux,x64,aci` | 1 | 2 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.5) |
 | `ghrunner-aci-16` | [audio-studio](https://github.com/shinyay/audio-studio) (private) | `azure,linux,x64,aci` | 1 | 2 GB | ⏸️ Stopped (ephemeral, GH_PAT, restart=Always, v0.6.6) |
 | `ghrunner-aci-17` | [demo-video-studio](https://github.com/shinyay/demo-video-studio) (private) | `azure,linux,x64,aci` | 1 | 2 GB | ✅ Online (ephemeral, GH_PAT, restart=Always, v0.6.6) |
+
+> **⏸ Stopped runners** (07, 08, 10, 11, 13 — stopped 2026-11-29 to save cost, no jobs in the prior 90 days): the ACI container groups are retained with vCPU/memory billing stopped, and the GitHub registrations are removed. Separate Defender for Cloud and shared ACR charges may remain. To resume, run `az container start --resource-group ghrunner-rg --name ghrunner-aci-NN --subscription <id>`; with a valid, authorized GH_PAT, the entrypoint mints a registration token and re-registers on start. Verify that the runner is online before dispatching jobs. Recreating on the current image (A3) is an alternative.
 
 ## Azure Resources
 
